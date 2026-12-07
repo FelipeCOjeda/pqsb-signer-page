@@ -91,6 +91,17 @@
       <p>O PQSB Signer é um serviço HTTP simples. A carteira envia o lock do cofre e o comando de gasto; o servidor roda o solver, valida com o consensus library e transmite a transação.</p>
     </section>
 
+    <section class="card">
+      <h2>Assinador offline com interface gráfica</h2>
+      <p>Se você não quiser manter um servidor online, baixe o assinador desktop:</p>
+      <p>
+        <a href="https://github.com/FelipeCOjeda/pqsb-offline-signer">
+          github.com/FelipeCOjeda/pqsb-offline-signer
+        </a>
+      </p>
+      <p>Ele pede o lock, o endereço de destino, a taxa e o funding, assina localmente e devolve o hex/txid para transmissão manual.</p>
+    </section>
+
     <h2>Fluxo</h2>
     <div class="card">
       <pre>wallet ── HTTPS + token ──▶ pqsb-signer ──▶ solver PQSB ──▶ mempool.space</pre>
