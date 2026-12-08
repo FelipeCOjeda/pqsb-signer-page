@@ -102,6 +102,11 @@
       <p>Ele pede o lock, o endereço de destino, a taxa e o funding, assina localmente e devolve o hex/txid para transmissão manual. Windows: use os arquivos <code>install-windows.bat</code> e <code>run-windows.bat</code> via WSL2.</p>
     </section>
 
+    <section class="card">
+      <h2>Funciona offline?</h2>
+      <p><strong>Sim.</strong> A assinatura é feita localmente no seu PC. Sem internet, você precisa ter o <code>lock.json</code>, o funding transaction em hex, o destino e a taxa. O botão de saldo online serve só para buscar esses dados automaticamente quando você está conectado.</p>
+    </section>
+
     <h2>Fluxo</h2>
     <div class="card">
       <pre>wallet ── HTTPS + token ──▶ pqsb-signer ──▶ solver PQSB ──▶ mempool.space</pre>
